@@ -1,7 +1,9 @@
 # Total Recall: moving the AI memory burden to the user
 
-**Craig Hoenderop** (@Trekcare). Drafted with AI assistance.
-**Status:** working draft, December 2026. Partly sourced, not peer reviewed. Nothing here has been built or tested by the author.
+**Craig, engineer** (@Trekcare). Drafted with AI assistance.
+**Rev 1.0**, 10 Dec 2026. Working draft. Partly sourced, not peer reviewed. Nothing here has been built or tested by the author.
+
+*Revision history: Rev 1.0 (10 Dec 2026) adds a revision number and history line to the 9 Dec draft; content is unchanged.*
 
 ## Abstract
 
